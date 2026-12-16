@@ -4,7 +4,7 @@ Repository pubblico per distribuire AppImage e altri pacchetti e fornire aggiorn
 
 ## Scaricare e aggiornare
 
-Apri la sezione **Releases**, cerca la release dell’applicazione che ti interessa e scarica il pacchetto adatto alla tua distribuzione e architettura. Le note di rilascio descrivono le modifiche della versione. [Vai alle release](https://github.com/elphio-gh/linux-releases/releases)
+Apri la sezione **Releases**, cerca la release dell’applicazione che ti interessa e scarica il pacchetto adatto alla tua distribuzione e architettura. Le note di rilascio descrivono le modifiche della versione. [Vai alle release](https://github.com/elphio-gh/elphio-linux-releases/releases)
 
 Se l’applicazione supporta il controllo degli aggiornamenti, puoi cercare nuove versioni anche dal suo menu.
 
