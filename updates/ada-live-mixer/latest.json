@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.1",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.1/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "e25d9e19ff64bbb71ec68bc77987e300d23d5ea746fa291198ef06df77ecfc00",
-  "notes": "Stato dei canali, riattivazione audio, ripristino delle uscite senza mute alla chiusura normale e sincronizzazione LED SMC."
+  "version": "0.1.2",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.2/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "f8534471ac2148b5f4d7146a17dd3af5d9ca4831f3d17108d7de4ace3426eefe",
+  "notes": "SMC-Mixer USB · Connessione MIDI di ritorno automatica e comandi LED distanziati di almeno 20 ms. Spie di mixer avviato e fermo sui primi due tasti inferiori."
 }
