@@ -1,0 +1,7 @@
+{
+  "app": "combine-audio",
+  "version": "0.3.6",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/combine-audio-v0.3.6/Combine_Audio-x86_64.AppImage",
+  "sha256": "e7b621a643c94ee1fe8f3558960f5629f714c7970d7269440381302f43586f8e",
+  "notes": "Collegamento visivo fra uscite, tasti volume sulla scheda integrata e comandi globali compatti."
+}
