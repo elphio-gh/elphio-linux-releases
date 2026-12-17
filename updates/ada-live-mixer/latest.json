@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.4",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.4/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "8320efc87a648fa09cf0734a90cd5af32b45c2feb8a652db6f3b31362b684a98",
-  "notes": "Popup dedicati per app e uscite. Controller e reset in Opzioni. Livelli con mouse o SMC. Rimosso il selettore di canale."
+  "version": "0.1.5",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.5/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "d734e4c1417be035bb5842d87afde0763aee2284c588992905dc43ebdffe402b",
+  "notes": "SMC · Tieni premuto ▶ per 2 secondi per avviare o Ⅱ per 2 secondi per richiedere l’arresto. Rimossa la riga informativa in fondo."
 }
