@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.2",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.2/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "f8534471ac2148b5f4d7146a17dd3af5d9ca4831f3d17108d7de4ace3426eefe",
-  "notes": "SMC-Mixer USB · Connessione MIDI di ritorno automatica e comandi LED distanziati di almeno 20 ms. Spie di mixer avviato e fermo sui primi due tasti inferiori."
+  "version": "0.1.3",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.3/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "a8937e918e2e23d72c0d4d43f62e843b2ca90b0ab57efae390699b71f761be72",
+  "notes": "VU meter dopo il fader. Barre e CLIP si azzerano subito a volume zero. Preascolto indipendente."
 }
