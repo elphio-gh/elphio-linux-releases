@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.3",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.3/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "a8937e918e2e23d72c0d4d43f62e843b2ca90b0ab57efae390699b71f761be72",
-  "notes": "VU meter dopo il fader. Barre e CLIP si azzerano subito a volume zero. Preascolto indipendente."
+  "version": "0.1.4",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.4/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "8320efc87a648fa09cf0734a90cd5af32b45c2feb8a652db6f3b31362b684a98",
+  "notes": "Popup dedicati per app e uscite. Controller e reset in Opzioni. Livelli con mouse o SMC. Rimosso il selettore di canale."
 }
