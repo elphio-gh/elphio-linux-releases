@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.0",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.0/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "c86e515974733ef3ee793afeec50c4206a6ad58d892d52097c80d333099f9c68",
-  "notes": "Prima versione di ADA Live Mixer con sei sorgenti, due master, preascolto e SMC-Mixer."
+  "version": "0.1.1",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.1/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "e25d9e19ff64bbb71ec68bc77987e300d23d5ea746fa291198ef06df77ecfc00",
+  "notes": "Stato dei canali, riattivazione audio, ripristino delle uscite senza mute alla chiusura normale e sincronizzazione LED SMC."
 }
