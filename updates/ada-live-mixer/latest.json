@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.9",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.9/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "c96cc25a947ae8ef336792b51fd982c1921006e05f0a2e25f4e60a6f3984c3f8",
-  "notes": "Installazione nel menu KDE, icone e titoli scorrevoli, cambio app anche a mixer attivo, S e R con i nomi delle uscite, Q sincronizzato con la SMC, impostazioni e crediti."
+  "version": "0.1.10",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.10/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "5ea193f33f3f0fb89dad86503a9409b45ec3654bdcdeb33b2630e30a4f92bfa7",
+  "notes": "Ascolta Sala sul canale 7 e nuovo cursore Mix sala visibile insieme al preascolto. Più spazio ai fader e ai VU meter senza la riga delle percentuali."
 }
