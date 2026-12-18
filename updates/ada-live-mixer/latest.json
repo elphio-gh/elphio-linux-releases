@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.10",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.10/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "5ea193f33f3f0fb89dad86503a9409b45ec3654bdcdeb33b2630e30a4f92bfa7",
-  "notes": "Ascolta Sala sul canale 7 e nuovo cursore Mix sala visibile insieme al preascolto. Più spazio ai fader e ai VU meter senza la riga delle percentuali."
+  "version": "0.1.11",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.11/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "d0017c4215f73bfa47eb9a0339dde784572bec7aa74c83d6efdbe4637c6102f6",
+  "notes": "SMC · Aggancio dei fader leggermente più tollerante. Ora bastano due punti di vicinanza sulla scala 0–100."
 }
