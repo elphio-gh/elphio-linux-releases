@@ -1,7 +1,6 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.16",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.16/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "c0b3c8e2174144d2600a59a51522c678b5640bbd5ba557e5306e30b976d156ae",
-  "notes": "M, S, R e □ allineati a sinistra. Puoi scegliere Nessuna uscita sui canali 7 e 8."
+  "version": "0.1.17",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.17/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "e86ecb48ecf0b24ed597f2509aefc390e283aa8e8d93fde8ebf354ddbdcdab68"
 }
