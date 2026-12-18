@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.6",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.6/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "dda05265be35f20a46a10987024395439bf9ee7d2cbd24fde1617380c7bf88db",
-  "notes": "Premi □ per scegliere Gain, Low, Mid, High o Pan su ciascun canale. Dopo 5 secondi la manopola torna inattiva. Tieni premuto Ⅱ per 2 secondi per fermare il mixer senza conferma."
+  "version": "0.1.7",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.7/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "4cda2769d1b2f2216cfb653b310811fc18ecc28f14c62e0f68f272791ddecea1",
+  "notes": "Mini VU di ingresso sui canali 1–6, selettore con icone e titoli, assegnazione dei singoli flussi audio del browser a fader distinti."
 }
