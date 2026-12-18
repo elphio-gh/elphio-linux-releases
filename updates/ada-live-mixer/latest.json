@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.15",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.15/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "eeaaabe4b864e20f112b16610cd65e001110513bc3386b879ce3edcb505e54e8",
-  "notes": "Il tasto Parametri mostra un quadrato come sulla SMC, su tutti gli otto canali."
+  "version": "0.1.16",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.16/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "c0b3c8e2174144d2600a59a51522c678b5640bbd5ba557e5306e30b976d156ae",
+  "notes": "M, S, R e □ allineati a sinistra. Puoi scegliere Nessuna uscita sui canali 7 e 8."
 }
