@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.11",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.11/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "d0017c4215f73bfa47eb9a0339dde784572bec7aa74c83d6efdbe4637c6102f6",
-  "notes": "SMC · Aggancio dei fader leggermente più tollerante. Ora bastano due punti di vicinanza sulla scala 0–100."
+  "version": "0.1.12",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.12/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "3a2993e1eb3ff30fe564662adc9a443a4cb652fae301cde680beb567a3b51847",
+  "notes": "Mix sala diventa un crossfader con scatto centrale e indicatore verde. Migliorata la registrazione dell’icona nel menu di KDE."
 }
