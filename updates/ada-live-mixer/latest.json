@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.14",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.14/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "888320c003d6321fc5ef9bbfdc539d82dcdef22d93ad6f821d39b0d126c7c928",
-  "notes": "SMC · Aggancio a schermo dal primo movimento ricevuto. Se le spie lampeggiano ancora, riaccendi la SMC a mixer fermo dopo l’aggiornamento."
+  "version": "0.1.15",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.15/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "eeaaabe4b864e20f112b16610cd65e001110513bc3386b879ce3edcb505e54e8",
+  "notes": "Il tasto Parametri mostra un quadrato come sulla SMC, su tutti gli otto canali."
 }
