@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.12",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.12/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "3a2993e1eb3ff30fe564662adc9a443a4cb652fae301cde680beb567a3b51847",
-  "notes": "Mix sala diventa un crossfader con scatto centrale e indicatore verde. Migliorata la registrazione dell’icona nel menu di KDE."
+  "version": "0.1.13",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.13/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "e2419fd43b09cfcd1fbc921875ee4a3338e3e73f760779c6067bacbd05efbd70",
+  "notes": "SMC · Una guida ambra mostra dove si trova il fader fisico. ALZA o ABBASSA indica come muoverlo e scompare all’aggancio."
 }
