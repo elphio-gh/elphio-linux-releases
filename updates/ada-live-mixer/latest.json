@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.8",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.8/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "681170ea0cab0de224b46dd72d28533c8da3cf12f741695c877a1075ed7fa5ff",
-  "notes": "Guida rapida in Opzioni e con F1, suggerimenti al passaggio del mouse, dettagli degli errori copiabili e verifica dei collegamenti PipeWire prima di prendere il controllo dell’audio."
+  "version": "0.1.9",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.9/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "c96cc25a947ae8ef336792b51fd982c1921006e05f0a2e25f4e60a6f3984c3f8",
+  "notes": "Installazione nel menu KDE, icone e titoli scorrevoli, cambio app anche a mixer attivo, S e R con i nomi delle uscite, Q sincronizzato con la SMC, impostazioni e crediti."
 }
