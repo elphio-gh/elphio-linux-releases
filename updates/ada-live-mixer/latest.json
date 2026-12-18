@@ -1,7 +1,7 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.5",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.5/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "d734e4c1417be035bb5842d87afde0763aee2284c588992905dc43ebdffe402b",
-  "notes": "SMC · Tieni premuto ▶ per 2 secondi per avviare o Ⅱ per 2 secondi per richiedere l’arresto. Rimossa la riga informativa in fondo."
+  "version": "0.1.6",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.6/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "dda05265be35f20a46a10987024395439bf9ee7d2cbd24fde1617380c7bf88db",
+  "notes": "Premi □ per scegliere Gain, Low, Mid, High o Pan su ciascun canale. Dopo 5 secondi la manopola torna inattiva. Tieni premuto Ⅱ per 2 secondi per fermare il mixer senza conferma."
 }
