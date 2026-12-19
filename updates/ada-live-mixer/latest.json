@@ -1,6 +1,6 @@
 {
   "app": "ada-live-mixer",
-  "version": "0.1.17",
-  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.17/ADA_Live_Mixer-x86_64.AppImage",
-  "sha256": "e86ecb48ecf0b24ed597f2509aefc390e283aa8e8d93fde8ebf354ddbdcdab68"
+  "version": "0.1.18",
+  "url": "https://github.com/elphio-gh/elphio-linux-releases/releases/download/ada-live-mixer-v0.1.18/ADA_Live_Mixer-x86_64.AppImage",
+  "sha256": "bf5743023a8f15d5607406e8ee425b82101510cbb55c60c998854cccc263fcd8"
 }
